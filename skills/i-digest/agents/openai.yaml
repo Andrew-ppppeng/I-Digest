@@ -1,0 +1,8 @@
+interface:
+  display_name: "I-Digest"
+  short_description: "Fetch or generate personalized I-Digest briefings"
+  brand_color: "#16A34A"
+  default_prompt: "Use $i-digest to run /digest-fetch and show my latest I-Digest briefing."
+
+policy:
+  allow_implicit_invocation: true
